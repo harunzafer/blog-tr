@@ -12,17 +12,17 @@
 		<link href="/css/prism.css" rel="stylesheet" />
 		<meta name="viewport" content="width=device-width" />
 		<meta http-equiv="content-security-policy" content="">
-		<link href="./_app/immutable/assets/_page-65589fd2.css" rel="stylesheet">
-		<link rel="modulepreload" href="./_app/immutable/start-294d85aa.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/index-c3577ca2.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/singletons-8a3cb1f1.js">
+		<link href="./_app/immutable/assets/_page-3878489a.css" rel="stylesheet">
+		<link rel="modulepreload" href="./_app/immutable/start-389e349d.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/index-6a072fe1.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/singletons-56149131.js">
 		<link rel="modulepreload" href="./_app/immutable/chunks/preload-helper-41c905a7.js">
-		<link rel="modulepreload" href="./_app/immutable/components/pages/_layout.svelte-d53185d7.js">
+		<link rel="modulepreload" href="./_app/immutable/components/pages/_layout.svelte-f360e6df.js">
 		<link rel="modulepreload" href="./_app/immutable/modules/pages/_layout.js-9cbb603b.js">
 		<link rel="modulepreload" href="./_app/immutable/chunks/_layout-da46b06b.js">
-		<link rel="modulepreload" href="./_app/immutable/components/pages/_slug_/_page.svelte-17051bc0.js">
-		<link rel="modulepreload" href="./_app/immutable/modules/pages/_slug_/_page.js-703bc481.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/_page-0e551ea3.js">
+		<link rel="modulepreload" href="./_app/immutable/components/pages/_slug_/_page.svelte-91dedd55.js">
+		<link rel="modulepreload" href="./_app/immutable/modules/pages/_slug_/_page.js-d52f8270.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/_page-46a6f2f3.js">
 	</head>
 	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents">
@@ -43,8 +43,7 @@
 
 <article class="mb-4"><div class="post-header"><h1>SQL 17: Örnek Okul Veritabanı</h1></div>
 
-
-	<img align="left" style="margin-right: 30px;margin-bottom: 0px;" src="img/blog/Schema-SQL1.jpg">
+	<div><img align="left" style="margin-right: 30px;margin-bottom: 0px;" src="img/blog/Schema-SQL1.jpg">
 <p>Bundan sonraki SQL derslerinde üzerinde çeşitli sorgular çalıştırabileceğimiz, sade, anlaşılır ve yeterince veri içeren bir veritabanına ihtiyacımız olacak. Okul veritabanını temelde bu amaçla hazırladım. Ayrıca Java ve PHP ile ileride yapacağım örnek veritabanı uygulamalarında da aynı veritabanını kullanmayı düşünüyorum. Sonuç olarak eğitim amaçlı ideal bir veritabanı oldu. Okul veritabanının bu ilk versiyonu 6 tablodan oluşuyor. Tabloların açıklamaları ve ilişkileri aşağıdaki gibidir.</p>
 <p><img src="/img/blog/okul_vt_hrzafer.png" alt="okul_vt_hrzafer"></p>
 <p>Öğrenci ile Bölüm arasında bire-çok ilişki vardır. Yani bir öğrencinin <strong>bir ve yalnız bir</strong> bölümü olur. Aynı şekilde Ders ile Bölüm arasında ve Öğretmen ile Bölüm arasında da bire-çok ilişki var. Yani her ders ve öğretmen bir bölüme ait olmak zorunda. Öğrenci ile Ders arasında çoğa-çok ilişki vardır. Yani bir öğrenci birden fazla ders alabilir. Bir dersi de birden fazla öğrenci alabilir. Bu nedenle bu ilişki ögrenci_ders adındaki ayrı bir tabloda ele alındı. Aynı şekilde Öğretmen ile Ders arasında da çoğa çok ilişki vardır. Yani bir dersi birden fazla öğretmen verebilir. Ve bir öğretmen birden fazla ders verebilir. Veritabanının yapısı (structure) bu şekilde. Bu yapıyı daha iyi anlamak için bazı tabloları girilen örnek verilerle birlikte görelim: </p>
@@ -69,37 +68,33 @@
 <ul><li><a href="/sql-14-kumeleme-fonksiyonlari">SQL 14: Kümeleme Fonksiyonları</a></li>
 <li><a href="/sql-15-group-by-ifadesi">SQL 15: GROUP BY İfadesi</a></li>
 <li><a href="/sql-16-having-ifadesi">SQL 16: HAVING İfadesi</a></li>
-<li><a href="/sql-18-join-turleri">SQL 18: Join Türleri</a></li></ul>
+<li><a href="/sql-18-join-turleri">SQL 18: Join Türleri</a></li></ul></div>
 
   <p>29 Mayıs 2012 Salı tarihinde yayınlandı.</p></article>
 
-<div class="fastsvelte-ad svelte-193d74l"><div class="ad-container svelte-193d74l"><h3 class="svelte-193d74l">🚀 SaaS Uygulamanızı Aylar Değil, Saatler İçinde Yayınlayın</h3>
-		<p class="svelte-193d74l">FastSvelte ile FastAPI + SvelteKit + PostgreSQL kullanarak tam özellikli SaaS uygulamaları geliştirin.
-			Kimlik doğrulama, ödeme entegrasyonu, admin paneli ve daha fazlası hazır.
-			<strong class="svelte-193d74l">215+ saat geliştirme süresinden tasarruf edin.</strong></p>
-		<div class="features svelte-193d74l"><span class="svelte-193d74l">✓ Stripe Ödemeler</span>
-			<span class="svelte-193d74l">✓ Google OAuth</span>
-			<span class="svelte-193d74l">✓ AI/ML Hazır</span>
-			<span class="svelte-193d74l">✓ Docker</span></div>
-		<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="ad-button svelte-193d74l">FastSvelte&#39;i Keşfedin →
-		</a></div>
-</div></div></div></div></main>
+<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="fastsvelte-ad svelte-xsq9jc"><div class="ad-container svelte-xsq9jc"><h3 class="svelte-xsq9jc">🚀 SaaS&#39;ınızı aylar değil saatler içinde yayına alın</h3>
+		<p class="svelte-xsq9jc">Kimlik doğrulama, ödeme ve admin paneli dahil. <strong class="svelte-xsq9jc">+215 saat kazanın.</strong></p>
+		<div class="features svelte-xsq9jc"><span class="svelte-xsq9jc">✓ Stripe</span>
+			<span class="svelte-xsq9jc">✓ Google OAuth</span>
+			<span class="svelte-xsq9jc">✓ AI / ML</span>
+			<span class="svelte-xsq9jc">✓ Docker</span></div></div>
+</a></div></div></div></main>
 
 <footer class="border-top"><div class="container px-4 px-lg-5"><div class="row gx-4 gx-lg-5 justify-content-center"><div class="col-md-10 col-lg-8 col-xl-7"><ul class="list-inline text-center"><li class="list-inline-item"><a href="https://www.linkedin.com/in/hrzafer"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i>
                                 <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a></li>
                     <li class="list-inline-item"><a href="https://github.com/harunzafer"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i>
                                 <i class="fab fa-github fa-stack-1x fa-inverse"></i></span></a></li></ul>
-                <div class="small text-center text-muted fst-italic">Copyright © <a href="/">Harun Reşit Zafer</a> 2025</div></div></div></div></footer>
+                <div class="small text-center text-muted fst-italic">Copyright © <a href="/">Harun Reşit Zafer</a> 2026</div></div></div></div></footer>
 
 
-		<script type="module" data-sveltekit-hydrate="1guc01n">
-			import { start } from "./_app/immutable/start-294d85aa.js";
+		<script type="module" data-sveltekit-hydrate="kdfuaa">
+			import { start } from "./_app/immutable/start-389e349d.js";
 
 			start({
 				env: {},
 				paths: {"base":"","assets":""},
-				target: document.querySelector('[data-sveltekit-hydrate="1guc01n"]').parentNode,
-				version: "1759926516270",
+				target: document.querySelector('[data-sveltekit-hydrate="kdfuaa"]').parentNode,
+				version: "1778527453525",
 				hydrate: {
 					node_ids: [0, 3],
 					data: [null,null],

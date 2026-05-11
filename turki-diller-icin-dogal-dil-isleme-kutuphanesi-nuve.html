@@ -12,17 +12,17 @@
 		<link href="/css/prism.css" rel="stylesheet" />
 		<meta name="viewport" content="width=device-width" />
 		<meta http-equiv="content-security-policy" content="">
-		<link href="./_app/immutable/assets/_page-65589fd2.css" rel="stylesheet">
-		<link rel="modulepreload" href="./_app/immutable/start-294d85aa.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/index-c3577ca2.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/singletons-8a3cb1f1.js">
+		<link href="./_app/immutable/assets/_page-3878489a.css" rel="stylesheet">
+		<link rel="modulepreload" href="./_app/immutable/start-389e349d.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/index-6a072fe1.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/singletons-56149131.js">
 		<link rel="modulepreload" href="./_app/immutable/chunks/preload-helper-41c905a7.js">
-		<link rel="modulepreload" href="./_app/immutable/components/pages/_layout.svelte-d53185d7.js">
+		<link rel="modulepreload" href="./_app/immutable/components/pages/_layout.svelte-f360e6df.js">
 		<link rel="modulepreload" href="./_app/immutable/modules/pages/_layout.js-9cbb603b.js">
 		<link rel="modulepreload" href="./_app/immutable/chunks/_layout-da46b06b.js">
-		<link rel="modulepreload" href="./_app/immutable/components/pages/_slug_/_page.svelte-17051bc0.js">
-		<link rel="modulepreload" href="./_app/immutable/modules/pages/_slug_/_page.js-703bc481.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/_page-0e551ea3.js">
+		<link rel="modulepreload" href="./_app/immutable/components/pages/_slug_/_page.svelte-91dedd55.js">
+		<link rel="modulepreload" href="./_app/immutable/modules/pages/_slug_/_page.js-d52f8270.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/_page-46a6f2f3.js">
 	</head>
 	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents">
@@ -43,8 +43,7 @@
 
 <article class="mb-4"><div class="post-header"><h1>Türkî Diller için Doğal Dil İşleme Kütüphanesi: Nüve</h1></div>
 
-
-	<p>İnsan dili veya doğal dil günlük yaşantımızdaki en önemli iletişim kanalımız. Bilgiyi doğal dil biçiminde duyarak ya da okuyarak beynimize alır (input), beynimizde işler (processing) ve yazılı ya da sözlü olarak dışarı aktarırız (output). İletişim organlarımız ile birlikte beynimiz, bu işi mükemmel biçimde yerine getirirken bilgisayarlar doğal dili işleyebilme konusunda henüz emekleme aşamasındalar. Yine de son 10 yıldır günlük yaşantımızda giderek artan biçimde doğal dil işleme tabanlı uygulamalardan istifade ediyoruz. MS Word gibi kelime işlemciler imla denetimi yaparken, Google Translate gibi uygulamalar otomatik çeviri yapıyor. E-posta hizmeti sağlayıcıları e-postalarımızın istenmeyen (spam) olup olmadığını bizim okumamıza gerek kalmadan tespit edebiliyor. Milyonlarca kullanıcının tweet ya da yorumlarını tek tek okumak zorunda olmadan bir ürün, kişi ya da kurum hakkındaki genel kanaati otomatik olarak tespit edebiliyoruz. </p>
+	<div><p>İnsan dili veya doğal dil günlük yaşantımızdaki en önemli iletişim kanalımız. Bilgiyi doğal dil biçiminde duyarak ya da okuyarak beynimize alır (input), beynimizde işler (processing) ve yazılı ya da sözlü olarak dışarı aktarırız (output). İletişim organlarımız ile birlikte beynimiz, bu işi mükemmel biçimde yerine getirirken bilgisayarlar doğal dili işleyebilme konusunda henüz emekleme aşamasındalar. Yine de son 10 yıldır günlük yaşantımızda giderek artan biçimde doğal dil işleme tabanlı uygulamalardan istifade ediyoruz. MS Word gibi kelime işlemciler imla denetimi yaparken, Google Translate gibi uygulamalar otomatik çeviri yapıyor. E-posta hizmeti sağlayıcıları e-postalarımızın istenmeyen (spam) olup olmadığını bizim okumamıza gerek kalmadan tespit edebiliyor. Milyonlarca kullanıcının tweet ya da yorumlarını tek tek okumak zorunda olmadan bir ürün, kişi ya da kurum hakkındaki genel kanaati otomatik olarak tespit edebiliyoruz. </p>
 <p>Yakın gelecekte bilgisayarlara klavye-fare yerine konuşma ile komut verebiliriz. Tuşlamak yerine “yaz kızım” diyebiliriz. Arama motorlarına “Türkiye’nin en kalabalık 3 ilindeki toplam nüfus ne kadar” gibi bir soru sorup, toplama-çıkarma yapmadan tek seferde cevap alabiliriz. Otomobilimizdeki navigasyon cihazıyla yoldaki dayıya adres sorar gibi samimi olabiliriz. </p>
 <h3>Doğal dil işleme (Natural Language Processing, NLP, DDİ)</h3>
 <p>bu ve benzeri pek çok uygulamayı mümkün kılmak için doğal dillerin bilgisayarlar tarafından işlenmeye müsait modellerini çıkarmaya, bu modellere en uygun veri yapılarını ve algoritmaları geliştirmeye çalışan bir <strong>bilgisayar bilimi</strong> alt alanıdır. Ancak dillerin yapısı birbirinden farklı olduğu için geliştirilen yöntemler de genelde bir veya bir grup dile uygun olmaktadır. Tahmin edeceğiniz gibi bu konuda yapılan çalışmalarda İngilizce açık ara başı çekmektedir. İngilizce için tasarlanmış modeller, veri yapıları, algoritmalar söz konusu Türkçe olduğunda etkisini çoğu zaman yitirmektedir. Yukarıda bahsettiğim mevcut ve muhtemel pek çok DDİ uygulamasının Türkçe için de yüksek başarımlı olarak çalışması, bu konuda Türkçe için yapılan çalışmaların sayısına ve kalitesine bağlıdır. Örnek vermek gerekirse MS Word İngilizce metinler için daha detaylı ve hatasız bir imla denetimi sunarken Türkçe metinler için sadece kelime bazında ve hata oranı daha yüksek imla denetimi sunmaktadır.</p>
@@ -63,37 +62,33 @@
 <p><strong>Test kümeleri hazırlama:</strong> Kapsamlı test verileri hazırlayarak Nüve’nin daha kararlı çalışmasına olanak sağlayabilirsiniz. Ben de bu testlerden uygun olanları birim testlerine (unit test) dönüştürebilir ve geliştirme aşamasında daha rahat hareket edebilirim. </p>
 <p><strong>Doğrudan kütüphaneye katkıda bulunma:</strong> Eğer iyi derecede C# biliyor ve DDİ çalışıyorsanız Nüve’de henüz bulunmayan bazı modülleri yazabilirsiniz. </p>
 <p><strong>Kütüphaneyi Himayeye Alma:</strong> Ülkemiz şartlarında bunun gerçekleşme ihtimali zilyonda bir olsa da burada açıkça belirtmek isterim ki eğer Nüve’nin özelde projeniz, şirketiniz vs. ve genelde ülkemiz için önemli katkılarının olacağına inanıyorsanız projeyi himayenize alıp tüm vaktimi kütüphanenin geliştirilmesine ayırmama imkan sağlayabilirsiniz. </p>
-<p>Nüve’nin insanlığa faydalı olması dileğiyle</p>
+<p>Nüve’nin insanlığa faydalı olması dileğiyle</p></div>
 
   <p>19 Mayıs 2014 Pazartesi tarihinde yayınlandı.</p></article>
 
-<div class="fastsvelte-ad svelte-193d74l"><div class="ad-container svelte-193d74l"><h3 class="svelte-193d74l">🚀 SaaS Uygulamanızı Aylar Değil, Saatler İçinde Yayınlayın</h3>
-		<p class="svelte-193d74l">FastSvelte ile FastAPI + SvelteKit + PostgreSQL kullanarak tam özellikli SaaS uygulamaları geliştirin.
-			Kimlik doğrulama, ödeme entegrasyonu, admin paneli ve daha fazlası hazır.
-			<strong class="svelte-193d74l">215+ saat geliştirme süresinden tasarruf edin.</strong></p>
-		<div class="features svelte-193d74l"><span class="svelte-193d74l">✓ Stripe Ödemeler</span>
-			<span class="svelte-193d74l">✓ Google OAuth</span>
-			<span class="svelte-193d74l">✓ AI/ML Hazır</span>
-			<span class="svelte-193d74l">✓ Docker</span></div>
-		<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="ad-button svelte-193d74l">FastSvelte&#39;i Keşfedin →
-		</a></div>
-</div></div></div></div></main>
+<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="fastsvelte-ad svelte-xsq9jc"><div class="ad-container svelte-xsq9jc"><h3 class="svelte-xsq9jc">🚀 SaaS&#39;ınızı aylar değil saatler içinde yayına alın</h3>
+		<p class="svelte-xsq9jc">Kimlik doğrulama, ödeme ve admin paneli dahil. <strong class="svelte-xsq9jc">+215 saat kazanın.</strong></p>
+		<div class="features svelte-xsq9jc"><span class="svelte-xsq9jc">✓ Stripe</span>
+			<span class="svelte-xsq9jc">✓ Google OAuth</span>
+			<span class="svelte-xsq9jc">✓ AI / ML</span>
+			<span class="svelte-xsq9jc">✓ Docker</span></div></div>
+</a></div></div></div></main>
 
 <footer class="border-top"><div class="container px-4 px-lg-5"><div class="row gx-4 gx-lg-5 justify-content-center"><div class="col-md-10 col-lg-8 col-xl-7"><ul class="list-inline text-center"><li class="list-inline-item"><a href="https://www.linkedin.com/in/hrzafer"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i>
                                 <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a></li>
                     <li class="list-inline-item"><a href="https://github.com/harunzafer"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i>
                                 <i class="fab fa-github fa-stack-1x fa-inverse"></i></span></a></li></ul>
-                <div class="small text-center text-muted fst-italic">Copyright © <a href="/">Harun Reşit Zafer</a> 2025</div></div></div></div></footer>
+                <div class="small text-center text-muted fst-italic">Copyright © <a href="/">Harun Reşit Zafer</a> 2026</div></div></div></div></footer>
 
 
-		<script type="module" data-sveltekit-hydrate="kljbjj">
-			import { start } from "./_app/immutable/start-294d85aa.js";
+		<script type="module" data-sveltekit-hydrate="xulana">
+			import { start } from "./_app/immutable/start-389e349d.js";
 
 			start({
 				env: {},
 				paths: {"base":"","assets":""},
-				target: document.querySelector('[data-sveltekit-hydrate="kljbjj"]').parentNode,
-				version: "1759926516270",
+				target: document.querySelector('[data-sveltekit-hydrate="xulana"]').parentNode,
+				version: "1778527453525",
 				hydrate: {
 					node_ids: [0, 3],
 					data: [null,null],

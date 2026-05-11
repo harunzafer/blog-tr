@@ -12,17 +12,17 @@
 		<link href="/css/prism.css" rel="stylesheet" />
 		<meta name="viewport" content="width=device-width" />
 		<meta http-equiv="content-security-policy" content="">
-		<link href="./_app/immutable/assets/_page-65589fd2.css" rel="stylesheet">
-		<link rel="modulepreload" href="./_app/immutable/start-294d85aa.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/index-c3577ca2.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/singletons-8a3cb1f1.js">
+		<link href="./_app/immutable/assets/_page-3878489a.css" rel="stylesheet">
+		<link rel="modulepreload" href="./_app/immutable/start-389e349d.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/index-6a072fe1.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/singletons-56149131.js">
 		<link rel="modulepreload" href="./_app/immutable/chunks/preload-helper-41c905a7.js">
-		<link rel="modulepreload" href="./_app/immutable/components/pages/_layout.svelte-d53185d7.js">
+		<link rel="modulepreload" href="./_app/immutable/components/pages/_layout.svelte-f360e6df.js">
 		<link rel="modulepreload" href="./_app/immutable/modules/pages/_layout.js-9cbb603b.js">
 		<link rel="modulepreload" href="./_app/immutable/chunks/_layout-da46b06b.js">
-		<link rel="modulepreload" href="./_app/immutable/components/pages/_slug_/_page.svelte-17051bc0.js">
-		<link rel="modulepreload" href="./_app/immutable/modules/pages/_slug_/_page.js-703bc481.js">
-		<link rel="modulepreload" href="./_app/immutable/chunks/_page-0e551ea3.js">
+		<link rel="modulepreload" href="./_app/immutable/components/pages/_slug_/_page.svelte-91dedd55.js">
+		<link rel="modulepreload" href="./_app/immutable/modules/pages/_slug_/_page.js-d52f8270.js">
+		<link rel="modulepreload" href="./_app/immutable/chunks/_page-46a6f2f3.js">
 	</head>
 	<body data-sveltekit-preload-data="hover">
 		<div style="display: contents">
@@ -43,8 +43,7 @@
 
 <article class="mb-4"><div class="post-header"><h1>Java ve SQLite: Örnek Veritabanı Uygulaması – 4</h1></div>
 
-
-	<img align="left" style="margin-right: 30px;margin-bottom: 0px;" src="img/blog/sqlite.png">
+	<div><img align="left" style="margin-right: 30px;margin-bottom: 0px;" src="img/blog/sqlite.png">
 <p>Bundan önceki <a href="/netbeans-java-mysql-ornek-veritabani-uygulamasi-1">üç makale</a> MySql veritabanı kullanan küçük masaüstü uygulamalarıydı. Ancak MySql aslında masaüstü uygulamalarında kullanılmak için tasarlanmış bir <a href="/veritabanina-genel-bakis">veritabanı yönetim sistemi</a> değil. Daha çok web ve dağıtık uygulamalar için kullanılan bir çözüm. Bu nedenle veritabanı bir sunucu üzerinden hizmet veriyor ve veritabanını kullanacak olan tüm uygulamalar veriye bu sunucu üzerinden ulaşıyor. Bir masaüstü uygulamasının ihtiyaç duyacağı <strong>yerel</strong> bilgileri MySql veritabanı kullanarak sakladığımızda, o uygulamayı kuracağımız her bilgisayara bir de mysql sunucu kurmamız, hatta veritabanını da sunucuda yeniden oluşturmamız gerekiyor. Sözün kısası uzun zamandır bu problemle ilgili sorular geliyordu ve çözüm olarak Sqlite’i öneriyordum. Bu yazıda bu önerimi örnek bir uygulama ile pekiştireceğim. Bu arada Sqlite veritabanını kullanan uygulama ve işletim sistemlerinden bazılarının Firefox, Opera, Chrome, Skype, Dropbox, Windows Phone 8, Apple iOS, Symbian Os, Google Android vs. olduğunu hatırlatalım.</p>
 <p>Bu yazıda ayrıntılı bir anlatım yapmak yerine kısaca önceki makalelerde yaptığımız çalışmayı SQLite’e uyarladım. Çünkü önceki makaleler yeterince ayrıntılı. Bu uyarlamayı Netbeans projesi olarak yazının sonundaki bağlantıdan indirebilirsiniz. Java ve veritabanı konusunda hiç tecrübeniz yoksa önce <a href="/netbeans-java-mysql-ornek-veritabani-uygulamasi-1">ilk üç makaleyi</a> çalışmanızı tavsiye ederim. </p>
 <h3>1- SQLite veritabanı oluşturma**</h3>
@@ -82,37 +81,33 @@
 <h3>İlgili Yazılar</h3>
 <ul><li><a href="/netbeans-java-mysql-ornek-veritabani-uygulamasi-1">Netbeans, Java, MySQL: Örnek Veritabanı Uygulaması – 1</a></li>
 <li><a href="/netbeans-java-mysql-ornek-veritabani-uygulamasi-2">Netbeans, Java, MySQL: Örnek Veritabanı Uygulaması – 2</a></li>
-<li><a href="/netbeans-java-mysql-ornek-veritabani-uygulamasi-3">Netbeans, Java, MySQL: Örnek Veritabanı Uygulaması – 3</a></li></ul>
+<li><a href="/netbeans-java-mysql-ornek-veritabani-uygulamasi-3">Netbeans, Java, MySQL: Örnek Veritabanı Uygulaması – 3</a></li></ul></div>
 
   <p>17 Eylül 2012 Pazartesi tarihinde yayınlandı.</p></article>
 
-<div class="fastsvelte-ad svelte-193d74l"><div class="ad-container svelte-193d74l"><h3 class="svelte-193d74l">🚀 SaaS Uygulamanızı Aylar Değil, Saatler İçinde Yayınlayın</h3>
-		<p class="svelte-193d74l">FastSvelte ile FastAPI + SvelteKit + PostgreSQL kullanarak tam özellikli SaaS uygulamaları geliştirin.
-			Kimlik doğrulama, ödeme entegrasyonu, admin paneli ve daha fazlası hazır.
-			<strong class="svelte-193d74l">215+ saat geliştirme süresinden tasarruf edin.</strong></p>
-		<div class="features svelte-193d74l"><span class="svelte-193d74l">✓ Stripe Ödemeler</span>
-			<span class="svelte-193d74l">✓ Google OAuth</span>
-			<span class="svelte-193d74l">✓ AI/ML Hazır</span>
-			<span class="svelte-193d74l">✓ Docker</span></div>
-		<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="ad-button svelte-193d74l">FastSvelte&#39;i Keşfedin →
-		</a></div>
-</div></div></div></div></main>
+<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="fastsvelte-ad svelte-xsq9jc"><div class="ad-container svelte-xsq9jc"><h3 class="svelte-xsq9jc">🚀 SaaS&#39;ınızı aylar değil saatler içinde yayına alın</h3>
+		<p class="svelte-xsq9jc">Kimlik doğrulama, ödeme ve admin paneli dahil. <strong class="svelte-xsq9jc">+215 saat kazanın.</strong></p>
+		<div class="features svelte-xsq9jc"><span class="svelte-xsq9jc">✓ Stripe</span>
+			<span class="svelte-xsq9jc">✓ Google OAuth</span>
+			<span class="svelte-xsq9jc">✓ AI / ML</span>
+			<span class="svelte-xsq9jc">✓ Docker</span></div></div>
+</a></div></div></div></main>
 
 <footer class="border-top"><div class="container px-4 px-lg-5"><div class="row gx-4 gx-lg-5 justify-content-center"><div class="col-md-10 col-lg-8 col-xl-7"><ul class="list-inline text-center"><li class="list-inline-item"><a href="https://www.linkedin.com/in/hrzafer"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i>
                                 <i class="fab fa-linkedin fa-stack-1x fa-inverse"></i></span></a></li>
                     <li class="list-inline-item"><a href="https://github.com/harunzafer"><span class="fa-stack fa-lg"><i class="fas fa-circle fa-stack-2x"></i>
                                 <i class="fab fa-github fa-stack-1x fa-inverse"></i></span></a></li></ul>
-                <div class="small text-center text-muted fst-italic">Copyright © <a href="/">Harun Reşit Zafer</a> 2025</div></div></div></div></footer>
+                <div class="small text-center text-muted fst-italic">Copyright © <a href="/">Harun Reşit Zafer</a> 2026</div></div></div></div></footer>
 
 
-		<script type="module" data-sveltekit-hydrate="1q99w9g">
-			import { start } from "./_app/immutable/start-294d85aa.js";
+		<script type="module" data-sveltekit-hydrate="16kirct">
+			import { start } from "./_app/immutable/start-389e349d.js";
 
 			start({
 				env: {},
 				paths: {"base":"","assets":""},
-				target: document.querySelector('[data-sveltekit-hydrate="1q99w9g"]').parentNode,
-				version: "1759926516270",
+				target: document.querySelector('[data-sveltekit-hydrate="16kirct"]').parentNode,
+				version: "1778527453525",
 				hydrate: {
 					node_ids: [0, 3],
 					data: [null,null],

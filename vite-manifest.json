@@ -1,120 +1,13 @@
 {
   "src/routes/[slug]/+page.css": {
-    "file": "_app/immutable/assets/_page-65589fd2.css",
+    "file": "_app/immutable/assets/_page-3878489a.css",
     "src": "src/routes/[slug]/+page.css"
-  },
-  ".svelte-kit/generated/nodes/4.js": {
-    "file": "_app/immutable/chunks/4-c128cac4.js",
-    "src": ".svelte-kit/generated/nodes/4.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "src/routes/hakkinda/+page.md"
-    ]
-  },
-  ".svelte-kit/generated/nodes/1.js": {
-    "file": "_app/immutable/chunks/1-3fd31a33.js",
-    "src": ".svelte-kit/generated/nodes/1.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "node_modules/@sveltejs/kit/src/runtime/components/error.svelte"
-    ]
-  },
-  "_singletons-8a3cb1f1.js": {
-    "file": "_app/immutable/chunks/singletons-8a3cb1f1.js",
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "__page-a5e8a8ff.js": {
-    "file": "_app/immutable/chunks/_page-a5e8a8ff.js"
-  },
-  ".svelte-kit/generated/nodes/5.js": {
-    "file": "_app/immutable/chunks/5-4da69200.js",
-    "src": ".svelte-kit/generated/nodes/5.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "src/routes/iletisim/+page.md"
-    ]
-  },
-  "src/routes/+page.svelte": {
-    "file": "_app/immutable/components/pages/_page.svelte-16ade14a.js",
-    "src": "src/routes/+page.svelte",
-    "isEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "__layout-da46b06b.js": {
-    "file": "_app/immutable/chunks/_layout-da46b06b.js"
-  },
-  "_index-c3577ca2.js": {
-    "file": "_app/immutable/chunks/index-c3577ca2.js"
-  },
-  "src/routes/iletisim/+page.md": {
-    "file": "_app/immutable/components/pages/iletisim/_page.md-4480557e.js",
-    "src": "src/routes/iletisim/+page.md",
-    "isEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  ".svelte-kit/generated/nodes/3.js": {
-    "file": "_app/immutable/chunks/3-0d9222e5.js",
-    "src": ".svelte-kit/generated/nodes/3.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "__page-0e551ea3.js",
-      "src/routes/[slug]/+page.svelte"
-    ]
-  },
-  ".svelte-kit/generated/nodes/0.js": {
-    "file": "_app/immutable/chunks/0-2ea8cffa.js",
-    "src": ".svelte-kit/generated/nodes/0.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "__layout-da46b06b.js",
-      "src/routes/+layout.svelte"
-    ]
-  },
-  "src/routes/hakkinda/+page.md": {
-    "file": "_app/immutable/components/pages/hakkinda/_page.md-3611b13a.js",
-    "src": "src/routes/hakkinda/+page.md",
-    "isEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "node_modules/@sveltejs/kit/src/runtime/components/error.svelte": {
-    "file": "_app/immutable/components/error.svelte-fd8a988f.js",
-    "src": "node_modules/@sveltejs/kit/src/runtime/components/error.svelte",
-    "isEntry": true,
-    "imports": [
-      "_index-c3577ca2.js",
-      "_singletons-8a3cb1f1.js"
-    ]
-  },
-  ".svelte-kit/generated/nodes/2.js": {
-    "file": "_app/immutable/chunks/2-2c91782f.js",
-    "src": ".svelte-kit/generated/nodes/2.js",
-    "isDynamicEntry": true,
-    "imports": [
-      "__page-a5e8a8ff.js",
-      "src/routes/+page.svelte"
-    ]
   },
   "_preload-helper-41c905a7.js": {
     "file": "_app/immutable/chunks/preload-helper-41c905a7.js"
   },
-  "src/routes/blog/java-swing-pencerler-arasi-iletisim.md": {
-    "file": "_app/immutable/chunks/java-swing-pencerler-arasi-iletisim-eff5639e.js",
-    "src": "src/routes/blog/java-swing-pencerler-arasi-iletisim.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "__page-0e551ea3.js": {
-    "file": "_app/immutable/chunks/_page-0e551ea3.js",
+  "__page-46a6f2f3.js": {
+    "file": "_app/immutable/chunks/_page-46a6f2f3.js",
     "imports": [
       "_preload-helper-41c905a7.js"
     ],
@@ -154,45 +47,136 @@
       "src/routes/blog/yazilim-versiyon-numaralari.md"
     ]
   },
+  "__layout-da46b06b.js": {
+    "file": "_app/immutable/chunks/_layout-da46b06b.js"
+  },
+  "src/routes/+page.svelte": {
+    "file": "_app/immutable/components/pages/_page.svelte-da235163.js",
+    "src": "src/routes/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  ".svelte-kit/generated/nodes/3.js": {
+    "file": "_app/immutable/chunks/3-3783213d.js",
+    "src": ".svelte-kit/generated/nodes/3.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "__page-46a6f2f3.js",
+      "src/routes/[slug]/+page.svelte"
+    ]
+  },
+  "src/routes/iletisim/+page.md": {
+    "file": "_app/immutable/components/pages/iletisim/_page.md-823ad059.js",
+    "src": "src/routes/iletisim/+page.md",
+    "isEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  ".svelte-kit/generated/nodes/0.js": {
+    "file": "_app/immutable/chunks/0-c777ea39.js",
+    "src": ".svelte-kit/generated/nodes/0.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "__layout-da46b06b.js",
+      "src/routes/+layout.svelte"
+    ]
+  },
+  ".svelte-kit/generated/nodes/2.js": {
+    "file": "_app/immutable/chunks/2-cf17e56f.js",
+    "src": ".svelte-kit/generated/nodes/2.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "__page-a5e8a8ff.js",
+      "src/routes/+page.svelte"
+    ]
+  },
+  "__page-a5e8a8ff.js": {
+    "file": "_app/immutable/chunks/_page-a5e8a8ff.js"
+  },
+  ".svelte-kit/generated/nodes/4.js": {
+    "file": "_app/immutable/chunks/4-c9a6b9db.js",
+    "src": ".svelte-kit/generated/nodes/4.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/routes/hakkinda/+page.md"
+    ]
+  },
+  "src/routes/hakkinda/+page.md": {
+    "file": "_app/immutable/components/pages/hakkinda/_page.md-fa831a4f.js",
+    "src": "src/routes/hakkinda/+page.md",
+    "isEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "_singletons-56149131.js": {
+    "file": "_app/immutable/chunks/singletons-56149131.js",
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  ".svelte-kit/generated/nodes/1.js": {
+    "file": "_app/immutable/chunks/1-b01a227a.js",
+    "src": ".svelte-kit/generated/nodes/1.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "node_modules/@sveltejs/kit/src/runtime/components/error.svelte"
+    ]
+  },
+  "node_modules/@sveltejs/kit/src/runtime/components/error.svelte": {
+    "file": "_app/immutable/components/error.svelte-0fd7bd5e.js",
+    "src": "node_modules/@sveltejs/kit/src/runtime/components/error.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index-6a072fe1.js",
+      "_singletons-56149131.js"
+    ]
+  },
+  ".svelte-kit/generated/nodes/5.js": {
+    "file": "_app/immutable/chunks/5-8c1dbc16.js",
+    "src": ".svelte-kit/generated/nodes/5.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/routes/iletisim/+page.md"
+    ]
+  },
+  "_index-6a072fe1.js": {
+    "file": "_app/immutable/chunks/index-6a072fe1.js"
+  },
   "src/routes/+layout.svelte": {
-    "file": "_app/immutable/components/pages/_layout.svelte-d53185d7.js",
+    "file": "_app/immutable/components/pages/_layout.svelte-f360e6df.js",
     "src": "src/routes/+layout.svelte",
     "isEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/java-ve-sqlite-ornek-veritabani-uygulamasi.md": {
-    "file": "_app/immutable/chunks/java-ve-sqlite-ornek-veritabani-uygulamasi-44200107.js",
-    "src": "src/routes/blog/java-ve-sqlite-ornek-veritabani-uygulamasi.md",
+  "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-3.md": {
+    "file": "_app/immutable/chunks/netbeans-java-mysql-ornek-veritabani-uygulamasi-3-ecc2faa8.js",
+    "src": "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-3.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/hunspell-tr.md": {
-    "file": "_app/immutable/chunks/hunspell-tr-950148f1.js",
-    "src": "src/routes/blog/hunspell-tr.md",
+  "src/routes/blog/java-swing-pencerler-arasi-iletisim.md": {
+    "file": "_app/immutable/chunks/java-swing-pencerler-arasi-iletisim-63a7dc6d.js",
+    "src": "src/routes/blog/java-swing-pencerler-arasi-iletisim.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-1.md": {
-    "file": "_app/immutable/chunks/netbeans-java-mysql-ornek-veritabani-uygulamasi-1-60684725.js",
-    "src": "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-1.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
   "node_modules/@sveltejs/kit/src/runtime/client/start.js": {
-    "file": "_app/immutable/start-294d85aa.js",
+    "file": "_app/immutable/start-389e349d.js",
     "src": "node_modules/@sveltejs/kit/src/runtime/client/start.js",
     "isEntry": true,
     "imports": [
-      "_index-c3577ca2.js",
-      "_singletons-8a3cb1f1.js",
+      "_index-6a072fe1.js",
+      "_singletons-56149131.js",
       "_preload-helper-41c905a7.js"
     ],
     "dynamicImports": [
@@ -204,68 +188,52 @@
       ".svelte-kit/generated/nodes/5.js"
     ]
   },
-  "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-3.md": {
-    "file": "_app/immutable/chunks/netbeans-java-mysql-ornek-veritabani-uygulamasi-3-799e6d7d.js",
-    "src": "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-3.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/nuve-ile-turkce-cumle-sonu-tespiti.md": {
-    "file": "_app/immutable/chunks/nuve-ile-turkce-cumle-sonu-tespiti-11917f4d.js",
-    "src": "src/routes/blog/nuve-ile-turkce-cumle-sonu-tespiti.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/pdf-dosyalarina-yer-imi-bookmark-eklemek.md": {
-    "file": "_app/immutable/chunks/pdf-dosyalarina-yer-imi-bookmark-eklemek-68acb600.js",
-    "src": "src/routes/blog/pdf-dosyalarina-yer-imi-bookmark-eklemek.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
   "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-2.md": {
-    "file": "_app/immutable/chunks/netbeans-java-mysql-ornek-veritabani-uygulamasi-2-0c953128.js",
+    "file": "_app/immutable/chunks/netbeans-java-mysql-ornek-veritabani-uygulamasi-2-8bf46bc3.js",
     "src": "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-2.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/sql-04-and-ve-or-islecleri.md": {
-    "file": "_app/immutable/chunks/sql-04-and-ve-or-islecleri-11b905eb.js",
-    "src": "src/routes/blog/sql-04-and-ve-or-islecleri.md",
+  "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-1.md": {
+    "file": "_app/immutable/chunks/netbeans-java-mysql-ornek-veritabani-uygulamasi-1-1fd4630b.js",
+    "src": "src/routes/blog/netbeans-java-mysql-ornek-veritabani-uygulamasi-1.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/sql-07-top-veya-limit-mysql.md": {
-    "file": "_app/immutable/chunks/sql-07-top-veya-limit-mysql-049fd249.js",
-    "src": "src/routes/blog/sql-07-top-veya-limit-mysql.md",
+  "src/routes/blog/hunspell-tr.md": {
+    "file": "_app/immutable/chunks/hunspell-tr-bd41c5d7.js",
+    "src": "src/routes/blog/hunspell-tr.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/sql-11-as-sozcugu-ve-takma-isimler-alias.md": {
-    "file": "_app/immutable/chunks/sql-11-as-sozcugu-ve-takma-isimler-alias-3befd32c.js",
-    "src": "src/routes/blog/sql-11-as-sozcugu-ve-takma-isimler-alias.md",
+  "src/routes/blog/java-ve-sqlite-ornek-veritabani-uygulamasi.md": {
+    "file": "_app/immutable/chunks/java-ve-sqlite-ornek-veritabani-uygulamasi-151fb4fb.js",
+    "src": "src/routes/blog/java-ve-sqlite-ornek-veritabani-uygulamasi.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/sql-dersleri.md": {
-    "file": "_app/immutable/chunks/sql-dersleri-ced44554.js",
-    "src": "src/routes/blog/sql-dersleri.md",
+  "src/routes/blog/nuve-ile-turkce-cumle-sonu-tespiti.md": {
+    "file": "_app/immutable/chunks/nuve-ile-turkce-cumle-sonu-tespiti-a86daac1.js",
+    "src": "src/routes/blog/nuve-ile-turkce-cumle-sonu-tespiti.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/pdf-dosyalarina-yer-imi-bookmark-eklemek.md": {
+    "file": "_app/immutable/chunks/pdf-dosyalarina-yer-imi-bookmark-eklemek-66f325de.js",
+    "src": "src/routes/blog/pdf-dosyalarina-yer-imi-bookmark-eklemek.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
     ]
   },
   "src/routes/+page.js": {
@@ -276,20 +244,28 @@
       "__page-a5e8a8ff.js"
     ]
   },
-  "src/routes/blog/yazilim-versiyon-numaralari.md": {
-    "file": "_app/immutable/chunks/yazilim-versiyon-numaralari-3c2e41c3.js",
-    "src": "src/routes/blog/yazilim-versiyon-numaralari.md",
+  "src/routes/blog/sql-11-as-sozcugu-ve-takma-isimler-alias.md": {
+    "file": "_app/immutable/chunks/sql-11-as-sozcugu-ve-takma-isimler-alias-1b4417f6.js",
+    "src": "src/routes/blog/sql-11-as-sozcugu-ve-takma-isimler-alias.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
-  "src/routes/blog/sql-08-like-1.md": {
-    "file": "_app/immutable/chunks/sql-08-like-1-49b8645d.js",
-    "src": "src/routes/blog/sql-08-like-1.md",
+  "src/routes/blog/sql-dersleri.md": {
+    "file": "_app/immutable/chunks/sql-dersleri-48892c97.js",
+    "src": "src/routes/blog/sql-dersleri.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-07-top-veya-limit-mysql.md": {
+    "file": "_app/immutable/chunks/sql-07-top-veya-limit-mysql-2d80e1f4.js",
+    "src": "src/routes/blog/sql-07-top-veya-limit-mysql.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
     ]
   },
   "src/routes/+layout.js": {
@@ -300,176 +276,200 @@
       "__layout-da46b06b.js"
     ]
   },
+  "src/routes/blog/sql-17-ornek-okul-veritabani.md": {
+    "file": "_app/immutable/chunks/sql-17-ornek-okul-veritabani-9008a5fb.js",
+    "src": "src/routes/blog/sql-17-ornek-okul-veritabani.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-08-like-isleci-operatoru-2.md": {
+    "file": "_app/immutable/chunks/sql-08-like-isleci-operatoru-2-129acae5.js",
+    "src": "src/routes/blog/sql-08-like-isleci-operatoru-2.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/yazilim-versiyon-numaralari.md": {
+    "file": "_app/immutable/chunks/yazilim-versiyon-numaralari-03b36e6a.js",
+    "src": "src/routes/blog/yazilim-versiyon-numaralari.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
   "src/routes/[slug]/+page.js": {
-    "file": "_app/immutable/modules/pages/_slug_/_page.js-703bc481.js",
+    "file": "_app/immutable/modules/pages/_slug_/_page.js-d52f8270.js",
     "src": "src/routes/[slug]/+page.js",
     "isEntry": true,
     "imports": [
       "_preload-helper-41c905a7.js",
-      "__page-0e551ea3.js"
+      "__page-46a6f2f3.js"
     ]
   },
-  "src/routes/blog/sql-18-join-turleri.md": {
-    "file": "_app/immutable/chunks/sql-18-join-turleri-4e64dd90.js",
-    "src": "src/routes/blog/sql-18-join-turleri.md",
+  "src/routes/blog/sql-08-like-1.md": {
+    "file": "_app/immutable/chunks/sql-08-like-1-b9d9412a.js",
+    "src": "src/routes/blog/sql-08-like-1.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/turki-diller-icin-dogal-dil-isleme-kutuphanesi-nuve.md": {
-    "file": "_app/immutable/chunks/turki-diller-icin-dogal-dil-isleme-kutuphanesi-nuve-25f11492.js",
-    "src": "src/routes/blog/turki-diller-icin-dogal-dil-isleme-kutuphanesi-nuve.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-10-between-isleci.md": {
-    "file": "_app/immutable/chunks/sql-10-between-isleci-d4b86155.js",
-    "src": "src/routes/blog/sql-10-between-isleci.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/[slug]/+page.svelte": {
-    "file": "_app/immutable/components/pages/_slug_/_page.svelte-17051bc0.js",
-    "src": "src/routes/[slug]/+page.svelte",
-    "isEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ],
-    "css": [
-      "_app/immutable/assets/_page-65589fd2.css"
-    ]
-  },
-  "src/routes/blog/veritabanina-genel-bakis.md": {
-    "file": "_app/immutable/chunks/veritabanina-genel-bakis-23c54455.js",
-    "src": "src/routes/blog/veritabanina-genel-bakis.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-06-order-by-siralama.md": {
-    "file": "_app/immutable/chunks/sql-06-order-by-siralama-0e7022f5.js",
-    "src": "src/routes/blog/sql-06-order-by-siralama.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-select-ifadesi.md": {
-    "file": "_app/immutable/chunks/sql-select-ifadesi-ed53478a.js",
-    "src": "src/routes/blog/sql-select-ifadesi.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-17-ornek-okul-veritabani.md": {
-    "file": "_app/immutable/chunks/sql-17-ornek-okul-veritabani-4ea979ad.js",
-    "src": "src/routes/blog/sql-17-ornek-okul-veritabani.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-distinct-ifadesi.md": {
-    "file": "_app/immutable/chunks/sql-distinct-ifadesi-f22df53c.js",
-    "src": "src/routes/blog/sql-distinct-ifadesi.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-05-karmasik-and-ve-or-sorgulari.md": {
-    "file": "_app/immutable/chunks/sql-05-karmasik-and-ve-or-sorgulari-515decd7.js",
-    "src": "src/routes/blog/sql-05-karmasik-and-ve-or-sorgulari.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/turkce-fiil-cekimleri-uygulamasi.md": {
-    "file": "_app/immutable/chunks/turkce-fiil-cekimleri-uygulamasi-9c880715.js",
-    "src": "src/routes/blog/turkce-fiil-cekimleri-uygulamasi.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-08-like-isleci-operatoru-2.md": {
-    "file": "_app/immutable/chunks/sql-08-like-isleci-operatoru-2-e19d9274.js",
-    "src": "src/routes/blog/sql-08-like-isleci-operatoru-2.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/turkce-imla-denetimi-uzerine.md": {
-    "file": "_app/immutable/chunks/turkce-imla-denetimi-uzerine-99aa4f4d.js",
-    "src": "src/routes/blog/turkce-imla-denetimi-uzerine.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-16-having-ifadesi.md": {
-    "file": "_app/immutable/chunks/sql-16-having-ifadesi-73294afe.js",
-    "src": "src/routes/blog/sql-16-having-ifadesi.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-13-sorguda-birden-fazla-tablo-kullanma-join-2.md": {
-    "file": "_app/immutable/chunks/sql-13-sorguda-birden-fazla-tablo-kullanma-join-2-a15514f2.js",
-    "src": "src/routes/blog/sql-13-sorguda-birden-fazla-tablo-kullanma-join-2.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
-    ]
-  },
-  "src/routes/blog/sql-where-clause.md": {
-    "file": "_app/immutable/chunks/sql-where-clause-a13e0d30.js",
-    "src": "src/routes/blog/sql-where-clause.md",
-    "isDynamicEntry": true,
-    "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
   "src/routes/blog/sql-09-in-isleci.md": {
-    "file": "_app/immutable/chunks/sql-09-in-isleci-8bc8d067.js",
+    "file": "_app/immutable/chunks/sql-09-in-isleci-0f462f18.js",
     "src": "src/routes/blog/sql-09-in-isleci.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/[slug]/+page.svelte": {
+    "file": "_app/immutable/components/pages/_slug_/_page.svelte-91dedd55.js",
+    "src": "src/routes/[slug]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_page-3878489a.css"
+    ]
+  },
+  "src/routes/blog/turkce-fiil-cekimleri-uygulamasi.md": {
+    "file": "_app/immutable/chunks/turkce-fiil-cekimleri-uygulamasi-5de44e95.js",
+    "src": "src/routes/blog/turkce-fiil-cekimleri-uygulamasi.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-10-between-isleci.md": {
+    "file": "_app/immutable/chunks/sql-10-between-isleci-4890a28d.js",
+    "src": "src/routes/blog/sql-10-between-isleci.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
     ]
   },
   "src/routes/blog/sql-12-sorguda-birden-fazla-tablo-kullanma-join-1.md": {
-    "file": "_app/immutable/chunks/sql-12-sorguda-birden-fazla-tablo-kullanma-join-1-15431f13.js",
+    "file": "_app/immutable/chunks/sql-12-sorguda-birden-fazla-tablo-kullanma-join-1-443eb346.js",
     "src": "src/routes/blog/sql-12-sorguda-birden-fazla-tablo-kullanma-join-1.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-13-sorguda-birden-fazla-tablo-kullanma-join-2.md": {
+    "file": "_app/immutable/chunks/sql-13-sorguda-birden-fazla-tablo-kullanma-join-2-6cb9e382.js",
+    "src": "src/routes/blog/sql-13-sorguda-birden-fazla-tablo-kullanma-join-2.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/veritabanina-genel-bakis.md": {
+    "file": "_app/immutable/chunks/veritabanina-genel-bakis-409da5b7.js",
+    "src": "src/routes/blog/veritabanina-genel-bakis.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-04-and-ve-or-islecleri.md": {
+    "file": "_app/immutable/chunks/sql-04-and-ve-or-islecleri-09c27edd.js",
+    "src": "src/routes/blog/sql-04-and-ve-or-islecleri.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-where-clause.md": {
+    "file": "_app/immutable/chunks/sql-where-clause-7348c9c6.js",
+    "src": "src/routes/blog/sql-where-clause.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-16-having-ifadesi.md": {
+    "file": "_app/immutable/chunks/sql-16-having-ifadesi-c1a26c4c.js",
+    "src": "src/routes/blog/sql-16-having-ifadesi.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/turkce-imla-denetimi-uzerine.md": {
+    "file": "_app/immutable/chunks/turkce-imla-denetimi-uzerine-86683c2b.js",
+    "src": "src/routes/blog/turkce-imla-denetimi-uzerine.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/turki-diller-icin-dogal-dil-isleme-kutuphanesi-nuve.md": {
+    "file": "_app/immutable/chunks/turki-diller-icin-dogal-dil-isleme-kutuphanesi-nuve-9b1a9b03.js",
+    "src": "src/routes/blog/turki-diller-icin-dogal-dil-isleme-kutuphanesi-nuve.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-distinct-ifadesi.md": {
+    "file": "_app/immutable/chunks/sql-distinct-ifadesi-367af88e.js",
+    "src": "src/routes/blog/sql-distinct-ifadesi.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-18-join-turleri.md": {
+    "file": "_app/immutable/chunks/sql-18-join-turleri-ad73a490.js",
+    "src": "src/routes/blog/sql-18-join-turleri.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-06-order-by-siralama.md": {
+    "file": "_app/immutable/chunks/sql-06-order-by-siralama-08e3833f.js",
+    "src": "src/routes/blog/sql-06-order-by-siralama.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-select-ifadesi.md": {
+    "file": "_app/immutable/chunks/sql-select-ifadesi-a195aa34.js",
+    "src": "src/routes/blog/sql-select-ifadesi.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
+    ]
+  },
+  "src/routes/blog/sql-05-karmasik-and-ve-or-sorgulari.md": {
+    "file": "_app/immutable/chunks/sql-05-karmasik-and-ve-or-sorgulari-032d776a.js",
+    "src": "src/routes/blog/sql-05-karmasik-and-ve-or-sorgulari.md",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index-6a072fe1.js"
     ]
   },
   "src/routes/blog/sql-14-kumeleme-fonksiyonlari.md": {
-    "file": "_app/immutable/chunks/sql-14-kumeleme-fonksiyonlari-3e596ef4.js",
+    "file": "_app/immutable/chunks/sql-14-kumeleme-fonksiyonlari-cd3508ff.js",
     "src": "src/routes/blog/sql-14-kumeleme-fonksiyonlari.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   },
   "src/routes/blog/sql-15-group-by-ifadesi.md": {
-    "file": "_app/immutable/chunks/sql-15-group-by-ifadesi-28f4f40c.js",
+    "file": "_app/immutable/chunks/sql-15-group-by-ifadesi-7386622b.js",
     "src": "src/routes/blog/sql-15-group-by-ifadesi.md",
     "isDynamicEntry": true,
     "imports": [
-      "_index-c3577ca2.js"
+      "_index-6a072fe1.js"
     ]
   }
 }
