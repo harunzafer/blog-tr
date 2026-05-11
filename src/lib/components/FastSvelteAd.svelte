@@ -1,28 +1,22 @@
-<div class="fastsvelte-ad">
+<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="fastsvelte-ad">
 	<div class="ad-container">
-		
-		<h3>🚀 SaaS Uygulamanızı Aylar Değil, Saatler İçinde Yayınlayın</h3>
-		<p>
-			FastSvelte ile FastAPI + SvelteKit + PostgreSQL kullanarak tam özellikli SaaS uygulamaları geliştirin.
-			Kimlik doğrulama, ödeme entegrasyonu, admin paneli ve daha fazlası hazır.
-			<strong>215+ saat geliştirme süresinden tasarruf edin.</strong>
-		</p>
+		<h3>🚀 SaaS'ınızı aylar değil saatler içinde yayına alın</h3>
+		<p>Kimlik doğrulama, ödeme ve admin paneli dahil. <strong>+215 saat kazanın.</strong></p>
 		<div class="features">
-			<span>✓ Stripe Ödemeler</span>
+			<span>✓ Stripe</span>
 			<span>✓ Google OAuth</span>
-			<span>✓ AI/ML Hazır</span>
+			<span>✓ AI / ML</span>
 			<span>✓ Docker</span>
 		</div>
-		<a href="https://fastsvelte.dev/" target="_blank" rel="noopener noreferrer" class="ad-button">
-			FastSvelte'i Keşfedin →
-		</a>
 	</div>
-</div>
+</a>
 
 <style>
 	.fastsvelte-ad {
+		display: block;
 		margin: 3rem 0;
 		padding: 0;
+		text-decoration: none;
 	}
 
 	.ad-container {
@@ -34,6 +28,7 @@
 		transition: transform 0.3s ease, box-shadow 0.3s ease;
 		position: relative;
 		overflow: hidden;
+		text-align: center;
 	}
 
 	.ad-container::before {
@@ -47,21 +42,9 @@
 		pointer-events: none;
 	}
 
-	.ad-container:hover {
+	.fastsvelte-ad:hover .ad-container {
 		transform: translateY(-2px);
 		box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-	}
-
-	.ad-badge {
-		display: inline-block;
-		background: rgba(255, 255, 255, 0.2);
-		padding: 0.25rem 0.75rem;
-		border-radius: 20px;
-		font-size: 0.75rem;
-		font-weight: 600;
-		text-transform: uppercase;
-		letter-spacing: 0.5px;
-		margin-bottom: 1rem;
 	}
 
 	.ad-container h3 {
@@ -89,8 +72,8 @@
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.75rem;
-		margin-bottom: 1.5rem;
 		position: relative;
+		justify-content: center;
 	}
 
 	.features span {
@@ -100,24 +83,6 @@
 		font-size: 0.875rem;
 		font-weight: 500;
 		backdrop-filter: blur(10px);
-	}
-
-	.ad-button {
-		display: inline-block;
-		background: white;
-		color: #667eea;
-		padding: 0.75rem 1.5rem;
-		border-radius: 6px;
-		text-decoration: none;
-		font-weight: 600;
-		transition: all 0.3s ease;
-		position: relative;
-	}
-
-	.ad-button:hover {
-		background: #f8f9fa;
-		color: #764ba2;
-		transform: scale(1.05);
 	}
 
 	@media (max-width: 768px) {
